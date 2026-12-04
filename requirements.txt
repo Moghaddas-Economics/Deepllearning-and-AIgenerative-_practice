@@ -1,4 +1,5 @@
-# Required offline baseline (CPU)
+# Required offline baseline (CPU
+google-genai
 pymupdf>=1.23
 numpy>=1.24
 pandas>=2.0
